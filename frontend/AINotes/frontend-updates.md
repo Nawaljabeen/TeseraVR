@@ -38,15 +38,20 @@
 
 ## Update Log
 
-### 2026-12-07 07:59 (UTC-8) — Added Team Rules File
+### 2026-12-07 08:01 (UTC-8) — F2: Setup Guardrails
 
 - **Author / Model:** MabbiF / Claude Opus 5.5
-- **Date:** 2026-12-07 07:59 UTC-8
+- **Date:** 2026-12-07 08:01 UTC-8
 - **Branch:** `frontend_s_a`
-- **Commit:** Written on top of `F1: Setup` (`18d2b08`)
-- **Summary:** Added `AINotes/rules.md`, the list of standing team rules every model must follow, and linked it from Purpose & Protocol above.
+- **Commit:** `F2: Setup Guardrails` (on top of `F1: Setup`, `18d2b08`)
+- **Summary:** Added `AINotes/rules.md`, the standing team rules every model must follow, and linked it from Purpose & Protocol above. Guardrails placed in F2:
+  1. Date every AINotes update and note the commit it was written on top of.
+  2. Record every new rule the user gives in `rules.md` right away.
+  3. Frontend code lives in `frontend/`; the repo root holds only repo-level files.
+  4. Do only what was asked (a skeleton request means deps, config and empty folders only).
+  5. Read the whole `AINotes/` folder before starting any session.
 - **Key Files:** `frontend/AINotes/rules.md`, `frontend/AINotes/frontend-updates.md`
-- **Decisions / Gotchas:** Rules are numbered and never renumbered or deleted (retired rules are struck through). Every AINotes change is dated.
+- **Decisions / Gotchas:** `rules.md` is the source of truth; this list is a snapshot as of F2. Rules are numbered and never renumbered or deleted (retired rules are struck through).
 - **Next / Follow-ups:** Add new rules to `rules.md` as the user gives them.
 
 ### 2026-12-07 07:57 (UTC-8) — Dependency/API Gotchas From the Skeleton Setup
@@ -54,7 +59,7 @@
 - **Author / Model:** MabbiF / Claude Opus 5.5
 - **Date:** 2026-12-07 07:57 UTC-8
 - **Branch:** `frontend_s_a`
-- **Commit:** Written on top of `F1: Setup` (`18d2b08`)
+- **Commit:** `F2: Setup Guardrails` (on top of `F1: Setup`, `18d2b08`)
 - **Summary:** No code changes. Records version-specific API differences found while building the skeleton (`55e6cacc`). Several installed packages are newer majors than most models know, so code from memory may fail typecheck.
 - **Key Files:** `frontend/vite.config.ts`, `frontend/src/main.tsx`, `frontend/src/test/setup.ts`, `frontend/tsconfig.app.json`, `frontend/package.json`
 - **Decisions / Gotchas:**

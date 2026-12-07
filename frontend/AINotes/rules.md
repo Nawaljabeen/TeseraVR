@@ -2,7 +2,7 @@
 
 Standing rules from the team. Every AI model working in this repo must read and follow them before doing any work.
 
-**Last updated:** 2026-12-07 07:59 (UTC-8), on top of `F1: Setup` (`18d2b08`)
+**Last updated:** 2026-12-07 08:01 (UTC-8), part of `F2: Setup Guardrails` (on top of `F1: Setup`, `18d2b08`)
 
 ## How to Update This File
 
@@ -23,3 +23,6 @@ Standing rules from the team. Every AI model working in this repo must read and 
 
 4. **Do only what was asked.** A request for a skeleton or setup means dependencies, config and empty folders only: no pages, components, stores or sample data. Suggest extras instead of building them.
    _Added 2026-12-07 07:59 (UTC-8)_
+
+5. **Read the AINotes folder before starting any session.** At the start of every session, before any other work, read everything in `frontend/AINotes/` (at least `rules.md` and `frontend-updates.md`) and follow it.
+   _Added 2026-12-07 08:01 (UTC-8)_
